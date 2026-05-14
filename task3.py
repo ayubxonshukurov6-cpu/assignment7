@@ -1,0 +1,1 @@
+print("First 10 Rows:")
